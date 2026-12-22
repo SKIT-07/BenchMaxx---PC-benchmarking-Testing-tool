@@ -1,4 +1,4 @@
-﻿BENCHMAXX 5.0 — hardware monitor, benchmark and PC simulator
+﻿BENCHMAXX — hardware monitor, benchmark and PC simulator
 Windows 10/11 · Linux · macOS
 português, English, español, français, Deutsch, русский, 中文, 日本語
 ===================================================================
